@@ -1,2 +1,2 @@
-FROM bkimminich/juice-shop:latest
+FROM docker.io/bkimminich/juice-shop:latest
 EXPOSE 3000
